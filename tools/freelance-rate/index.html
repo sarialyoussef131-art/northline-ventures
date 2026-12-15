@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freelance Rate Calculator - Price a Gig Correctly</title>
+<meta name="description" content="Free freelance pricing calculator. Add hours, revisions, platform fee and margin to get a price that actually pays you.">
+<meta property="og:title" content="Freelance Rate Calculator - Price a Gig Correctly">
+<meta property="og:description" content="Free freelance pricing calculator. Add hours, revisions, platform fee and margin to get a price that actually pays you.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://sarialyoussef131-art.github.io/northline-ventures/tools/freelance-rate/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%2322c55e'/></svg>">
+<style>
+:root{--bg:#0a1622;--bg2:#102436;--ink:#eaf2f7;--muted:#9db0c0;--line:#1d364d;--green:#22c55e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(10,22,34,.92);backdrop-filter:blur(12px);z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1060px;margin:0 auto;padding:0 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:0 0 16px var(--green)}
+main{padding:48px 0 30px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.12;letter-spacing:-1.2px;font-weight:800;margin-bottom:14px}
+.lede{color:var(--muted);font-size:18px;max-width:620px;margin-bottom:28px}
+h2{font-size:22px;margin:34px 0 10px;letter-spacing:-.4px}
+p{color:#d7e3ec;margin:12px 0}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px;margin:18px 0}
+label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:14px 0 6px;text-transform:uppercase;letter-spacing:.06em}
+input,select{width:100%;background:#0b1b29;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:16px;outline:none}
+input:focus,select:focus{border-color:var(--green)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+button{background:var(--green);color:#07111a;border:0;border-radius:10px;padding:13px 22px;font-size:15px;font-weight:800;cursor:pointer;margin-top:18px}
+button:hover{filter:brightness(1.08)}
+.out{background:#0b1b29;border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:20px;font-size:15px;min-height:56px;white-space:pre-wrap}
+.big{font-size:34px;font-weight:800;color:var(--green);letter-spacing:-1px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.grid{display:grid;gap:16px;margin:28px 0}
+.tool{display:block;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tool:hover{border-color:var(--green)}
+.tool b{font-size:19px;display:block;margin-bottom:6px}
+.tool span{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;margin-top:36px}
+.cta{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px;margin:30px 0 0}
+.btn{display:inline-block;margin-top:12px;background:var(--green);color:#07111a;padding:11px 20px;border-radius:10px;font-weight:800;font-size:14px}
+ul{margin:12px 0 12px 22px;color:#d7e3ec}
+li{margin:6px 0}
+@media print{header,footer,.noprint{display:none}body{background:#fff;color:#000}.card,.out{border-color:#ccc;background:#fff}p,td,th{color:#000}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Freelance Rate Calculator", "description": "Price freelance work with platform fees and revisions included.", "url": "https://sarialyoussef131-art.github.io/northline-ventures/tools/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0"}}</script>
+</head><body>
+<header><div class="nav"><a class="brand" href="../"><span class="dot"></span> Northline Ventures</a><a href="https://sarialyoussef131-art.github.io/northline-ventures/blog/" style="color:var(--muted);font-size:14px;font-weight:600">Guides</a></div></header>
+<main><div class="wrap"><h1>Freelance Rate Calculator</h1>
+
+<p>Price a service so the platform fee, revisions and admin are already paid for. This uses the formula from our guide: (hours + revisions) × rate, divided by (1 − fee), then multiplied by your margin buffer.</p>
+<div class="card">
+<div class="row"><div><label>Hours to deliver</label><input id="h" type="number" value="3" min="0" step="0.5"></div>
+<div><label>Your hourly rate ($)</label><input id="r" type="number" value="25" min="1"></div></div>
+<div class="row"><div><label>Revision hours</label><input id="rev" type="number" value="1" min="0" step="0.5"></div>
+<div><label>Platform fee (%)</label><input id="fee" type="number" value="20" min="0" max="60"></div></div>
+<div class="row"><div><label>Margin buffer (%)</label><input id="m" type="number" value="30" min="0" max="200"></div>
+<div><label>Materials cost ($)</label><input id="mat" type="number" value="0" min="0"></div></div>
+<button onclick="calc()">Calculate my price</button>
+<div class="out" id="out">Enter your numbers and press calculate.</div>
+<table id="pk" style="display:none"><tr><th>Package</th><th>Price</th><th>What to include</th></tr>
+<tr><td>Basic</td><td id="b1"></td><td>Core deliverable, one revision</td></tr>
+<tr><td>Standard</td><td id="b2"></td><td>Core + source files, two revisions</td></tr>
+<tr><td>Premium</td><td id="b3"></td><td>Everything + express delivery</td></tr></table>
+</div>
+<script>
+function calc(){
+  var h=+document.getElementById('h').value||0, r=+document.getElementById('r').value||0;
+  var rev=+document.getElementById('rev').value||0, fee=(+document.getElementById('fee').value||0)/100;
+  var m=1+((+document.getElementById('m').value||0)/100), mat=+document.getElementById('mat').value||0;
+  var base=(h+rev)*r+mat; var afterFee=base/(1-fee); var price=Math.round(afterFee*m);
+  var o=document.getElementById('out');
+  o.innerHTML='<span class="big">$'+price+'</span><br>Base cost $'+Math.round(base)+' · after '+Math.round(fee*100)+'% platform fee $'+Math.round(afterFee)+' · buffer '+Math.round((m-1)*100)+'%';
+  document.getElementById('b1').textContent='$'+Math.round(price*0.7);
+  document.getElementById('b2').textContent='$'+price;
+  document.getElementById('b3').textContent='$'+Math.round(price*1.5);
+  document.getElementById('pk').style.display='table';
+}
+</script>
+<p><b>How to use it:</b> you can legally charge less than the result, but never less than the base cost. If a client pushes below the basic price, the order is losing money.</p>
+<p>Want the templates and the offer scripts that go with it? The <a href="../b/freelance-kit/" style="color:var(--green)">Freelance Starter Kit</a> includes a pricing calculator with these formulas built in.</p>
+</div></main>
+<footer><div class="wrap"><p>Free tools from Northline Ventures. <a href="../" style="color:var(--green)">Browse the template store</a> · <a href="../blog/" style="color:var(--green)">Guides</a></p></div></footer>
+</body></html>

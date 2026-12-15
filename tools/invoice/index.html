@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Invoice Generator - Print or Save as PDF</title>
+<meta name="description" content="Create a clean invoice in your browser and print or save it as a PDF. No account, no software.">
+<meta property="og:title" content="Free Invoice Generator - Print or Save as PDF">
+<meta property="og:description" content="Create a clean invoice in your browser and print or save it as a PDF. No account, no software.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://sarialyoussef131-art.github.io/northline-ventures/tools/invoice/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%2322c55e'/></svg>">
+<style>
+:root{--bg:#0a1622;--bg2:#102436;--ink:#eaf2f7;--muted:#9db0c0;--line:#1d364d;--green:#22c55e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(10,22,34,.92);backdrop-filter:blur(12px);z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1060px;margin:0 auto;padding:0 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:0 0 16px var(--green)}
+main{padding:48px 0 30px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.12;letter-spacing:-1.2px;font-weight:800;margin-bottom:14px}
+.lede{color:var(--muted);font-size:18px;max-width:620px;margin-bottom:28px}
+h2{font-size:22px;margin:34px 0 10px;letter-spacing:-.4px}
+p{color:#d7e3ec;margin:12px 0}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px;margin:18px 0}
+label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:14px 0 6px;text-transform:uppercase;letter-spacing:.06em}
+input,select{width:100%;background:#0b1b29;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:16px;outline:none}
+input:focus,select:focus{border-color:var(--green)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+button{background:var(--green);color:#07111a;border:0;border-radius:10px;padding:13px 22px;font-size:15px;font-weight:800;cursor:pointer;margin-top:18px}
+button:hover{filter:brightness(1.08)}
+.out{background:#0b1b29;border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:20px;font-size:15px;min-height:56px;white-space:pre-wrap}
+.big{font-size:34px;font-weight:800;color:var(--green);letter-spacing:-1px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.grid{display:grid;gap:16px;margin:28px 0}
+.tool{display:block;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tool:hover{border-color:var(--green)}
+.tool b{font-size:19px;display:block;margin-bottom:6px}
+.tool span{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;margin-top:36px}
+.cta{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px;margin:30px 0 0}
+.btn{display:inline-block;margin-top:12px;background:var(--green);color:#07111a;padding:11px 20px;border-radius:10px;font-weight:800;font-size:14px}
+ul{margin:12px 0 12px 22px;color:#d7e3ec}
+li{margin:6px 0}
+@media print{header,footer,.noprint{display:none}body{background:#fff;color:#000}.card,.out{border-color:#ccc;background:#fff}p,td,th{color:#000}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Invoice Generator", "description": "Create and print an invoice.", "url": "https://sarialyoussef131-art.github.io/northline-ventures/tools/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0"}}</script>
+</head><body>
+<header><div class="nav"><a class="brand" href="../"><span class="dot"></span> Northline Ventures</a><a href="https://sarialyoussef131-art.github.io/northline-ventures/blog/" style="color:var(--muted);font-size:14px;font-weight:600">Guides</a></div></header>
+<main><div class="wrap"><h1>Free Invoice Generator</h1>
+
+<p>Fill this in and print to PDF. A clean invoice in thirty seconds, no account and no software.</p>
+<div class="card">
+<div class="row"><div><label>Your name / business</label><input id="from" value="Your Studio"></div>
+<div><label>Client name</label><input id="to" value="Client Name"></div></div>
+<div class="row"><div><label>Invoice number</label><input id="num" value="001"></div>
+<div><label>Date</label><input id="date" type="date"></div></div>
+<div class="row"><div><label>Service description</label><input id="desc" value="Service or product"></div>
+<div><label>Amount ($)</label><input id="amt" type="number" value="150" step="0.01"></div></div>
+<label>Payment terms</label><input id="terms" value="Due within 7 days. Bank transfer or PayPal.">
+<button onclick="make()">Preview invoice</button>
+<button onclick="window.print()" class="noprint" style="background:#fff;color:#07111a">Print / Save PDF</button>
+</div>
+<div class="card" id="inv"><p>Invoice preview appears here.</p></div>
+<script>
+document.getElementById('date').valueAsDate=new Date();
+function make(){
+  var f=document.getElementById('from').value, t=document.getElementById('to').value;
+  var n=document.getElementById('num').value, d=document.getElementById('date').value;
+  var de=document.getElementById('desc').value, a=(+document.getElementById('amt').value||0).toFixed(2);
+  var te=document.getElementById('terms').value;
+  document.getElementById('inv').innerHTML='<h2 style="margin-top:0">Invoice '+n+'</h2>'+
+    '<p><b>From:</b> '+f+'<br><b>To:</b> '+t+'<br><b>Date:</b> '+d+'</p>'+
+    '<table><tr><th>Description</th><th>Amount</th></tr><tr><td>'+de+'</td><td>$'+a+'</td></tr>'+
+    '<tr><td><b>Total</b></td><td><b>$'+a+'</b></td></tr></table><p>'+te+'</p>';
+}
+</script>
+<p><b>Tip:</b> send the invoice as a PDF attachment named <i>invoice-001-clientname.pdf</i>, and put the amount and due date in the email subject line.</p>
+<p>The <a href="../b/va-kit/" style="color:var(--green)">Virtual Assistant Client Kit</a> includes the invoice, scope document and onboarding checklist.</p>
+</div></main>
+<footer><div class="wrap"><p>Free tools from Northline Ventures. <a href="../" style="color:var(--green)">Browse the template store</a> · <a href="../blog/" style="color:var(--green)">Guides</a></p></div></footer>
+</body></html>

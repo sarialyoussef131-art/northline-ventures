@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profit Margin Calculator - Know Your Real Margin</title>
+<meta name="description" content="Free profit margin calculator for products sold online. Subtract cost of goods, shipping and marketplace fees.">
+<meta property="og:title" content="Profit Margin Calculator - Know Your Real Margin">
+<meta property="og:description" content="Free profit margin calculator for products sold online. Subtract cost of goods, shipping and marketplace fees.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://sarialyoussef131-art.github.io/northline-ventures/tools/profit-margin/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%2322c55e'/></svg>">
+<style>
+:root{--bg:#0a1622;--bg2:#102436;--ink:#eaf2f7;--muted:#9db0c0;--line:#1d364d;--green:#22c55e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(10,22,34,.92);backdrop-filter:blur(12px);z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1060px;margin:0 auto;padding:0 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:0 0 16px var(--green)}
+main{padding:48px 0 30px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.12;letter-spacing:-1.2px;font-weight:800;margin-bottom:14px}
+.lede{color:var(--muted);font-size:18px;max-width:620px;margin-bottom:28px}
+h2{font-size:22px;margin:34px 0 10px;letter-spacing:-.4px}
+p{color:#d7e3ec;margin:12px 0}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px;margin:18px 0}
+label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:14px 0 6px;text-transform:uppercase;letter-spacing:.06em}
+input,select{width:100%;background:#0b1b29;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:16px;outline:none}
+input:focus,select:focus{border-color:var(--green)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+button{background:var(--green);color:#07111a;border:0;border-radius:10px;padding:13px 22px;font-size:15px;font-weight:800;cursor:pointer;margin-top:18px}
+button:hover{filter:brightness(1.08)}
+.out{background:#0b1b29;border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:20px;font-size:15px;min-height:56px;white-space:pre-wrap}
+.big{font-size:34px;font-weight:800;color:var(--green);letter-spacing:-1px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.grid{display:grid;gap:16px;margin:28px 0}
+.tool{display:block;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tool:hover{border-color:var(--green)}
+.tool b{font-size:19px;display:block;margin-bottom:6px}
+.tool span{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;margin-top:36px}
+.cta{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px;margin:30px 0 0}
+.btn{display:inline-block;margin-top:12px;background:var(--green);color:#07111a;padding:11px 20px;border-radius:10px;font-weight:800;font-size:14px}
+ul{margin:12px 0 12px 22px;color:#d7e3ec}
+li{margin:6px 0}
+@media print{header,footer,.noprint{display:none}body{background:#fff;color:#000}.card,.out{border-color:#ccc;background:#fff}p,td,th{color:#000}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Profit Margin Calculator", "description": "Calculate net profit and margin per sale.", "url": "https://sarialyoussef131-art.github.io/northline-ventures/tools/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0"}}</script>
+</head><body>
+<header><div class="nav"><a class="brand" href="../"><span class="dot"></span> Northline Ventures</a><a href="https://sarialyoussef131-art.github.io/northline-ventures/blog/" style="color:var(--muted);font-size:14px;font-weight:600">Guides</a></div></header>
+<main><div class="wrap"><h1>Profit Margin Calculator</h1>
+
+<p>Work out the real margin on a product after cost of goods, shipping and marketplace fees. Enter numbers only; the tool does the rest.</p>
+<div class="card">
+<div class="row"><div><label>Sale price ($)</label><input id="p" type="number" value="49" min="0" step="0.01"></div>
+<div><label>Product cost ($)</label><input id="c" type="number" value="12" min="0" step="0.01"></div></div>
+<div class="row"><div><label>Shipping / delivery ($)</label><input id="s" type="number" value="4" min="0" step="0.01"></div>
+<div><label>Marketplace fee (%)</label><input id="f" type="number" value="10" min="0" max="60"></div></div>
+<button onclick="calc()">Calculate margin</button>
+<div class="out" id="out">Enter your numbers.</div>
+<table id="t" style="display:none"><tr><th>Line</th><th>Amount</th></tr>
+<tr><td>Gross revenue</td><td id="r1"></td></tr>
+<tr><td>Marketplace fee</td><td id="r2"></td></tr>
+<tr><td>Product cost</td><td id="r3"></td></tr>
+<tr><td>Shipping</td><td id="r4"></td></tr>
+<tr><td><b>Net profit</b></td><td id="r5"></td></tr>
+<tr><td>Net margin</td><td id="r6"></td></tr></table>
+</div>
+<script>
+function calc(){
+  var p=+document.getElementById('p').value||0, c=+document.getElementById('c').value||0;
+  var s=+document.getElementById('s').value||0, f=(+document.getElementById('f').value||0)/100;
+  var fee=p*f, net=p-fee-c-s, m=p>0?(net/p*100):0;
+  document.getElementById('out').innerHTML='<span class="big">$'+net.toFixed(2)+'</span> profit per sale · '+m.toFixed(1)+'% margin';
+  document.getElementById('r1').textContent='$'+p.toFixed(2);
+  document.getElementById('r2').textContent='-$'+fee.toFixed(2);
+  document.getElementById('r3').textContent='-$'+c.toFixed(2);
+  document.getElementById('r4').textContent='-$'+s.toFixed(2);
+  document.getElementById('r5').textContent='$'+net.toFixed(2);
+  document.getElementById('r6').textContent=m.toFixed(1)+'%';
+  document.getElementById('t').style.display='table';
+}
+</script>
+<p><b>Rule of thumb:</b> below 20% net margin, one refund or return wipes out the profit. Below 10%, you are buying work, not building a business.</p>
+<p>Track this per product, not per month: the <a href="../b/amazon-tracker/" style="color:var(--green)">Amazon Seller Profit Tracker</a> has the full sheet.</p>
+</div></main>
+<footer><div class="wrap"><p>Free tools from Northline Ventures. <a href="../" style="color:var(--green)">Browse the template store</a> · <a href="../blog/" style="color:var(--green)">Guides</a></p></div></footer>
+</body></html>
