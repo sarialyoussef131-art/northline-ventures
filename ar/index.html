@@ -30,7 +30,8 @@ h2{font-size:26px;margin:36px 0 14px}
 .cta{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:30px;margin:40px 0}
 form{display:grid;gap:12px;margin-top:16px}
 input,select,textarea{background:#0b1b29;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:15px;font-family:inherit;width:100%}
-button{background:var(--green);color:#07111a;border:0;border-radius:10px;padding:14px;font-size:16px;font-weight:800;cursor:pointer}
+button,.copy{background:var(--green);color:#07111a;border:0;border-radius:10px;padding:14px;font-size:16px;font-weight:800;cursor:pointer}
+.copy{background:#1d364d;color:#eaf2f7;width:100%;margin-top:10px}
 .note{color:var(--muted);font-size:13px;margin-top:10px}
 ul{margin:12px 24px 12px 0;color:#d7e3ec}
 li{margin:6px 0}
@@ -59,20 +60,9 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
 <div class="cta">
 <h2 style="margin-top:0">اطلب عرضاً</h2>
 <p style="color:var(--muted)">اكتب الخدمة التي تريدها وميزانيتك التقريبية. الرد خلال 24 ساعة.</p>
-<form action="https://formsubmit.co/sarialyous@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="طلب خدمة - Arabic">
-<input type="hidden" name="_next" value="https://sarialyoussef131-art.github.io/northline-ventures/thanks/">
-<input type="hidden" name="_captcha" value="false">
-<input name="الاسم" placeholder="الاسم" required>
-<input name="البريد أو واتساب" placeholder="البريد الإلكتروني أو رقم واتساب" required>
-<select name="الخدمة">
-<option>إدارة سوشيال ميديا</option><option>تصميم محتوى</option><option>إعداد متجر</option>
-<option>كتابة إعلانات</option><option>تحليل منافسين</option><option>باقات جاهزة</option>
-</select>
-<textarea name="التفاصيل" rows="4" placeholder="اكتب عن مشروعك: النشاط، عدد المتابعين، والمشكلة الحالية"></textarea>
-<button type="submit">أرسل الطلب</button>
-</form>
-<p class="note">أو راسلنا مباشرة: <a href="mailto:sarialyous@gmail.com" style="color:var(--green)">sarialyous@gmail.com</a> — الأسعار بالدولار وقابلة للنقاش حسب حجم العمل.</p>
+<a class="btn" href="mailto:sarialyous@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20-%20Northline%20Ventures&body=%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20-%20Northline%20Ventures%0A%0A%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9%3A%20%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%20%0A%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%88%20%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8%3A%20%0A%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9%3A%20%0A%0A%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%3A%0A" style="display:block;text-align:center;text-decoration:none;margin-top:16px">أرسل الطلب بالبريد</a>
+<button type="button" class="copy" data-order="طلب خدمة - Northline Ventures&#10;&#10;الخدمة: &#10;الاسم: &#10;البريد أو واتساب: &#10;الميزانية: &#10;&#10;تفاصيل المشروع:&#10;" onclick="navigator.clipboard.writeText(this.dataset.order);this.textContent='تم النسخ'">انسخ نص الطلب</button>
+<p class="note">الزر يفتح تطبيق البريد مع نص الطلب جاهزاً. أو راسلنا مباشرة: <a href="mailto:sarialyous@gmail.com" style="color:var(--green)">sarialyous@gmail.com</a> — الأسعار بالدولار وقابلة للنقاش حسب حجم العمل.</p>
 </div>
 
 <h2>لماذا السعر ثابت ورقي</h2>

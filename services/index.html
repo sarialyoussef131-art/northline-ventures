@@ -38,24 +38,10 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <div class="card"><h3>Social media management</h3><p>A monthly content calendar, 12 posts and community replies for one brand.</p><div class="meta"><span>From $250</span><span>monthly</span></div></div>
 <div class="card"><h3>Notion workspace setup</h3><p>A client-ready Notion workspace with projects, invoices and onboarding.</p><div class="meta"><span>From $120</span><span>3-5 days</span></div></div></div>
 <h2 style="margin:26px 0 8px;font-size:26px">Request a service</h2>
-<form class="orderform" action="https://formsubmit.co/sarialyous@gmail.com" method="POST">
-  <input type="hidden" name="_subject" value="Service request — Northline Ventures">
-  <input type="hidden" name="_next" value="https://sarialyoussef131-art.github.io/northline-ventures/thanks/">
-  <input type="hidden" name="_template" value="table">
-  <input name="name" placeholder="Your name" required>
-  <input type="email" name="email" placeholder="Your email" required>
-  <select name="service" required>
-    <option value="">Choose a service…</option>
-    <option value="Short-form video editing — from $25">Short-form video editing — from $25</option>
-<option value="YouTube thumbnail design — from $20">YouTube thumbnail design — from $20</option>
-<option value="Data entry & lead lists — from $15">Data entry & lead lists — from $15</option>
-<option value="Social media management — from $250">Social media management — from $250</option>
-<option value="Notion workspace setup — from $120">Notion workspace setup — from $120</option>
-  </select>
-  <textarea name="details" rows="4" placeholder="Project details, links, deadline…" required></textarea>
-  <button class="btn" type="submit">Send request</button>
-  <p class="small">You'll get a reply with a fixed quote within one business day.</p>
-</form>
+<p style="color:var(--muted);max-width:640px;margin-bottom:16px">Click the button: your mail app opens with a request template already written. Fill in the details and send. You'll get a fixed quote within one business day.</p>
+<a class="btn" href="mailto:sarialyous@gmail.com?subject=Service%20request%20-%20Northline%20Ventures&body=Service%20request%20%E2%80%94%20Northline%20Ventures%0A%0AService%3A%20%0AName%3A%20%0AEmail%3A%20%0ABudget%3A%20%0ADeadline%3A%20%0A%0AProject%20details%3A%0A">Request a quote by email</a>
+<button type="button" class="btn" data-order="Service request — Northline Ventures&#10;&#10;Service: &#10;Name: &#10;Email: &#10;Budget: &#10;Deadline: &#10;&#10;Project details:&#10;" onclick="navigator.clipboard.writeText(this.dataset.order);this.textContent='Copied'" style="background:#1d364d;color:#eaf2f7">Copy request template</button>
+<p class="small">Or write directly to <a href="mailto:sarialyous@gmail.com" style="color:var(--green)">sarialyous@gmail.com</a>.</p>
 </div>
 <footer><div class="wrap" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span>© 2026 Northline Ventures.</span><span><a href="../" style="color:var(--green)">Ventures</a></span></div></footer>
 </body></html>
