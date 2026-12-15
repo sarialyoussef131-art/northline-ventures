@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sarialyoussef131-art.github.io/northline-ventures/sitemap.xml
