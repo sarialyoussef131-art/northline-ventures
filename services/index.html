@@ -42,6 +42,25 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <a class="btn" href="mailto:sarialyous@gmail.com?subject=Service%20request%20-%20Northline%20Ventures&body=Service%20request%20%E2%80%94%20Northline%20Ventures%0A%0AService%3A%20%0AName%3A%20%0AEmail%3A%20%0ABudget%3A%20%0ADeadline%3A%20%0A%0AProject%20details%3A%0A">Request a quote by email</a>
 <button type="button" class="btn" data-order="Service request — Northline Ventures&#10;&#10;Service: &#10;Name: &#10;Email: &#10;Budget: &#10;Deadline: &#10;&#10;Project details:&#10;" onclick="navigator.clipboard.writeText(this.dataset.order);this.textContent='Copied'" style="background:#1d364d;color:#eaf2f7">Copy request template</button>
 <p class="small">Or write directly to <a href="mailto:sarialyous@gmail.com" style="color:var(--green)">sarialyous@gmail.com</a>.</p>
+<form class="orderform" action="https://api.web3forms.com/submit" method="POST" style="margin-top:22px">
+  <input type="hidden" name="access_key" value="e38cf209-e49a-4983-8816-719e3547a2f5">
+  <input type="hidden" name="subject" value="Service request - Northline Ventures">
+  <input type="hidden" name="from_name" value="Northline Ventures">
+  <input type="hidden" name="redirect" value="https://sarialyoussef131-art.github.io/northline-ventures/thanks/">
+  <input type="checkbox" name="botcheck" style="display:none">
+  <input name="name" placeholder="Your name" required>
+  <input type="email" name="email" placeholder="Your email" required>
+  <select name="service" required>
+    <option value="">Choose a service…</option>
+    <option value="Short-form video editing — from $25">Short-form video editing — from $25</option>
+<option value="YouTube thumbnail design — from $20">YouTube thumbnail design — from $20</option>
+<option value="Data entry & lead lists — from $15">Data entry & lead lists — from $15</option>
+<option value="Social media management — from $250">Social media management — from $250</option>
+<option value="Notion workspace setup — from $120">Notion workspace setup — from $120</option>
+  </select>
+  <textarea name="details" rows="3" placeholder="Project details, links, deadline…" required></textarea>
+  <button class="btn" type="submit">Send request</button>
+</form>
 </div>
 <footer><div class="wrap" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span>© 2026 Northline Ventures.</span><span><a href="../" style="color:var(--green)">Ventures</a></span></div></footer>
 </body></html>
