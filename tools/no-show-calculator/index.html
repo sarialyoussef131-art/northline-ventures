@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No-Show Revenue Calculator - What Empty Chairs Cost Salons and Clinics</title>
+<meta name="description" content="Free no-show calculator: weekly bookings, no-show rate and ticket size into monthly lost revenue and recoverable revenue from reminders.">
+<meta property="og:title" content="No-Show Revenue Calculator - What Empty Chairs Cost Salons and Clinics">
+<meta property="og:description" content="Free no-show calculator: weekly bookings, no-show rate and ticket size into monthly lost revenue and recoverable revenue from reminders.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://sarialyoussef131-art.github.io/northline-ventures/tools/no-show-calculator/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%2322c55e'/></svg>">
+<style>:root{--bg:#0a1622;--bg2:#102436;--ink:#eaf2f7;--muted:#9db0c0;--line:#1d364d;--green:#22c55e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(10,22,34,.92);backdrop-filter:blur(12px);z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1060px;margin:0 auto;padding:0 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:0 0 16px var(--green)}
+main{padding:48px 0 30px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.12;letter-spacing:-1.2px;font-weight:800;margin-bottom:14px}
+.lede{color:var(--muted);font-size:18px;max-width:620px;margin-bottom:28px}
+h2{font-size:22px;margin:34px 0 10px;letter-spacing:-.4px}
+p{color:#d7e3ec;margin:12px 0}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px;margin:18px 0}
+label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:14px 0 6px;text-transform:uppercase;letter-spacing:.06em}
+input,select{width:100%;background:#0b1b29;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:16px;outline:none}
+input:focus,select:focus{border-color:var(--green)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+button{background:var(--green);color:#07111a;border:0;border-radius:10px;padding:13px 22px;font-size:15px;font-weight:800;cursor:pointer;margin-top:18px}
+button:hover{filter:brightness(1.08)}
+.out{background:#0b1b29;border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:20px;font-size:15px;min-height:56px;white-space:pre-wrap}
+.big{font-size:34px;font-weight:800;color:var(--green);letter-spacing:-1px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.grid{display:grid;gap:16px;margin:28px 0}
+.tool{display:block;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tool:hover{border-color:var(--green)}
+.tool b{font-size:19px;display:block;margin-bottom:6px}
+.tool span{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;margin-top:36px}
+.cta{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px;margin:30px 0 0}
+.btn{display:inline-block;margin-top:12px;background:var(--green);color:#07111a;padding:11px 20px;border-radius:10px;font-weight:800;font-size:14px}
+.btn2{background:transparent;color:var(--green);border:1px solid var(--green)}
+ul{margin:12px 0 12px 22px;color:#d7e3ec}
+li{margin:6px 0}
+@media print{header,footer,.noprint{display:none}body{background:#fff;color:#000}.card,.out{border-color:#ccc;background:#fff}p,td,th{color:#000}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"No-Show Revenue Calculator","url":"https://sarialyoussef131-art.github.io/northline-ventures/tools/no-show-calculator/","offers":{"@type":"Offer","price":"0"}}</script>
+</head><body>
+<header><div class="nav"><a class="brand" href="https://sarialyoussef131-art.github.io/northline-ventures/"><span class="dot"></span> Northline Ventures</a><a href="https://sarialyoussef131-art.github.io/northline-ventures/blog/" style="color:var(--muted);font-size:14px;font-weight:600">Guides</a></div></header>
+<main><div class="wrap"><h1>No-Show Revenue Calculator</h1>
+<p>Empty chairs are not free. Enter your weekly bookings, no-show rate and average ticket: see the revenue walking out the door each month, and what reminder messages plus chat booking typically recover.</p>
+<div class="card">
+<div class="row"><div><label>Bookings per week</label><input id="bw" type="number" value="60" min="0"></div>
+<div><label>No-show rate (%)</label><input id="ns" type="number" value="12" min="0" step="0.5"></div></div>
+<div class="row"><div><label>Average ticket ($)</label><input id="at" type="number" value="45" min="0" step="0.01"></div>
+<div><label>Share reminders can recover (%)</label><input id="rc" type="number" value="50" min="0" max="100" step="5"></div></div>
+<button onclick="calc()">Calculate the loss</button>
+<div class="out" id="out">Enter your numbers and press calculate.</div>
+<table id="t" style="display:none"><tr><th>Line</th><th>Amount</th></tr>
+<tr><td>No-shows per month</td><td id="r1"></td></tr>
+<tr><td><b>Revenue lost per month</b></td><td id="r2"></td></tr>
+<tr><td>Recoverable with reminders + chat booking</td><td id="r3"></td></tr>
+<tr><td>Revenue still lost after reminders</td><td id="r4"></td></tr>
+<tr><td>Recovered revenue per year</td><td id="r5"></td></tr></table>
+</div>
+<div class="cta"><b>Fill the chair before it empties</b>
+<p style="color:var(--muted);font-size:14px;margin:8px 0 0">Reminder scripts (24h and 2h), a no-show policy card, rebooking messages and a waitlist routine - plus the chat/AI receptionist flows behind them.</p>
+<a class="btn" href="https://payhip.com/b/Q0kAd">Salon &amp; Clinic Booking Kit - $19</a> <a class="btn btn2" href="https://payhip.com/b/IBREw">AI Receptionist Kit - $24</a> <a class="btn btn2" href="https://payhip.com/b/WHvc5">Clinic Review Kit - $24</a></div>
+<div class="cta"><b>The Complete Library - all 132 kits, one download, $129</b><p style="color:var(--muted);font-size:14px;margin:8px 0 0">Worth $2,542 bought separately (save $2,413). Instant download, commercial-use license.</p><a class="btn" href="https://payhip.com/b/e4lgJ">Get all 132 kits - $129</a> <a class="btn btn2" href="https://sarialyoussef131-art.github.io/northline-ventures/b/complete-library/">See what is inside</a></div>
+<p><b>Rule of thumb:</b> two reminders beat one long message. 24h confirms the slot, 2h protects the chair - and a waitlist message turns a cancellation into someone else's booking.</p>
+<script>
+function calc(){
+ var bw=+document.getElementById('bw').value||0, ns=(+document.getElementById('ns').value||0)/100;
+ var at=+document.getElementById('at').value||0, rc=(+document.getElementById('rc').value||0)/100;
+ var noShows=bw*ns*4.33, lost=noShows*at, rec=lost*rc;
+ document.getElementById('out').innerHTML='<span class="big">$'+Math.round(lost).toLocaleString()+'</span><br>lost every month to no-shows - reminders could recover about $'+Math.round(rec).toLocaleString()+'/mo';
+ document.getElementById('r1').textContent=noShows.toFixed(1)+' bookings';
+ document.getElementById('r2').textContent='$'+lost.toFixed(2);
+ document.getElementById('r3').textContent='$'+rec.toFixed(2)+' / month';
+ document.getElementById('r4').textContent='$'+(lost-rec).toFixed(2)+' / month';
+ document.getElementById('r5').textContent='$'+(rec*12).toFixed(2);
+ document.getElementById('t').style.display='table';
+}
+</script></div></main>
+<footer><div class="wrap"><p>Free tools from Northline Ventures. <a href="https://sarialyoussef131-art.github.io/northline-ventures/" style="color:var(--green)">Browse the template store</a> - <a href="https://sarialyoussef131-art.github.io/northline-ventures/blog/" style="color:var(--green)">Guides</a></p></div></footer>
+</body></html>
