@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paid Surveys Hub + Northline Survey - Northline Ventures</title>
+<meta name="description" content="Solve paid surveys on legit panels (PayPal payouts go to your own account) and take the 1-minute Northline survey. No signup fee, ever.">
+<style>body{font-family:Segoe UI,system-ui,sans-serif;background:#0a1522;color:#eef4fa;margin:0}.wrap{max-width:900px;margin:0 auto;padding:32px 20px}h1{font-size:34px}a{color:#2fe6c8}.card{background:#101e30;border:1px solid #22405f;border-radius:16px;padding:20px;margin:16px 0}button{background:#00d2b4;border:0;border-radius:999px;padding:12px 22px;font-weight:700;cursor:pointer}input,select{width:100%;padding:10px;margin:6px 0 14px;border-radius:8px;border:1px solid #33506f;background:#0a1522;color:#eef4fa}.big{font-size:22px;font-weight:700}.panel{display:block;padding:14px 0;border-bottom:1px solid #22405f;text-decoration:none;color:#eef4fa}</style></head>
+<body><div class="wrap">
+<h1>Get paid to solve surveys</h1>
+<p>Two ways this page makes money: <b>(1)</b> you solve surveys on the panels below - payouts go straight to <b>your</b> PayPal/bank, signup is free and stays yours; <b>(2)</b> the 1-minute Northline survey helps us build kits people actually buy - answer it and get a matched kit recommendation.</p>
+<div class="card"><h2>Legit paid-survey panels (free signup, your own payout account)</h2>
+<a class="panel" href="https://www.swagbucks.com" target="_blank" rel="noopener"><b>Swagbucks</b> - surveys, videos, games. PayPal cash-out from $5.</a>
+<a class="panel" href="https://primeopinion.com" target="_blank" rel="noopener"><b>Prime Opinion</b> - short surveys, fast points, PayPal payout.</a>
+<a class="panel" href="https://www.surveyjunkie.com" target="_blank" rel="noopener"><b>Survey Junkie</b> - classic paid surveys, PayPal from $10.</a>
+<a class="panel" href="https://branded-surveys.com" target="_blank" rel="noopener"><b>Branded Surveys</b> - daily polls + surveys, PayPal payout.</a>
+<a class="panel" href="https://www.ysense.com" target="_blank" rel="noopener"><b>ySense</b> - surveys and tasks, PayPal from $10.</a>
+<p style="color:#9db4cc">Honest note: survey income is small ($1-5/hr realistic). It works as a filler, not a salary. The kits below are where the real money compounds.</p></div>
+<div class="card"><h2>1-minute Northline survey</h2>
+<label>1. What do you want to sell / start?</label><input id="q1" type="text" placeholder="e.g. AI service, printables, coaching">
+<label>2. Monthly income goal ($)</label><input id="q2" type="number" value="1000">
+<label>3. Hours per day you can give it</label><select id="q3"><option>Under 1</option><option>1-2</option><option>2-4</option><option>4+</option></select>
+<label>4. Biggest blocker</label><select id="q4"><option>No idea what to sell</option><option>No traffic</option><option>Pricing</option><option>Content takes too long</option></select>
+<label>5. Budget to start ($)</label><input id="q5" type="number" value="12">
+<label>6. Email for the PDF result (optional)</label><input id="q6" type="email" placeholder="you@example.com">
+<button onclick="done()">Get my matched kit</button>
+<div id="out" style="margin-top:16px"></div></div>
+<div class="card"><h2>Skip the surveys - own the store</h2>
+<p>129 ready-made business kits, now <b>$9-$16 each</b>, or all of them in one download for <b>$129</b> (worth $1,741 separately).</p>
+<p><a href="../b/complete-library/">Get the Complete Library - $129</a> - payment by PayPal/card at checkout, instant download.</p></div>
+<script>
+function done(){
+ var g=+document.getElementById('q2').value||0,b=+document.getElementById('q5').value||0;
+ var rec=g>=5000?'Complete Library ($129) - at your goal, one sale replaces 8 kit sales.':(b>=16?'AI Automation Agency Kit + Complete Library path.':'Start with one $9-$16 kit, sell it 2x, upgrade.');
+ document.getElementById('out').innerHTML='<span class="big">Your match:</span> '+rec+'<br>Goal $'+g.toLocaleString()+' - the fastest honest route is traffic (free tools) into one paid kit, then the Library.';
+}
+</script>
+<p><a href="../tools/">Free tools</a> - <a href="../">Northline Ventures</a></p>
+</div></body></html>
