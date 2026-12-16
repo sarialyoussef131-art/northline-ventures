@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Break-Even Jobs Calculator - Jobs Needed to Cover Fixed Costs</title>
+<meta name="description" content="Free break-even calculator for trades: fixed costs and profit per job into jobs per month to cover bills and jobs needed for your income goal.">
+<meta property="og:title" content="Break-Even Jobs Calculator - Jobs Needed to Cover Fixed Costs">
+<meta property="og:description" content="Free break-even calculator for trades: fixed costs and profit per job into jobs per month to cover bills and jobs needed for your income goal.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://sarialyoussef131-art.github.io/northline-ventures/tools/break-even-jobs/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%2322c55e'/></svg>">
+<style>:root{--bg:#0a1622;--bg2:#102436;--ink:#eaf2f7;--muted:#9db0c0;--line:#1d364d;--green:#22c55e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(10,22,34,.92);backdrop-filter:blur(12px);z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1060px;margin:0 auto;padding:0 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:0 0 16px var(--green)}
+main{padding:48px 0 30px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.12;letter-spacing:-1.2px;font-weight:800;margin-bottom:14px}
+.lede{color:var(--muted);font-size:18px;max-width:620px;margin-bottom:28px}
+h2{font-size:22px;margin:34px 0 10px;letter-spacing:-.4px}
+p{color:#d7e3ec;margin:12px 0}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px;margin:18px 0}
+label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:14px 0 6px;text-transform:uppercase;letter-spacing:.06em}
+input,select{width:100%;background:#0b1b29;border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:16px;outline:none}
+input:focus,select:focus{border-color:var(--green)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+button{background:var(--green);color:#07111a;border:0;border-radius:10px;padding:13px 22px;font-size:15px;font-weight:800;cursor:pointer;margin-top:18px}
+button:hover{filter:brightness(1.08)}
+.out{background:#0b1b29;border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:20px;font-size:15px;min-height:56px;white-space:pre-wrap}
+.big{font-size:34px;font-weight:800;color:var(--green);letter-spacing:-1px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.grid{display:grid;gap:16px;margin:28px 0}
+.tool{display:block;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tool:hover{border-color:var(--green)}
+.tool b{font-size:19px;display:block;margin-bottom:6px}
+.tool span{color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;margin-top:36px}
+.cta{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px;margin:30px 0 0}
+.btn{display:inline-block;margin-top:12px;background:var(--green);color:#07111a;padding:11px 20px;border-radius:10px;font-weight:800;font-size:14px}
+.btn2{background:transparent;color:var(--green);border:1px solid var(--green)}
+ul{margin:12px 0 12px 22px;color:#d7e3ec}
+li{margin:6px 0}
+@media print{header,footer,.noprint{display:none}body{background:#fff;color:#000}.card,.out{border-color:#ccc;background:#fff}p,td,th{color:#000}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Break-Even Jobs Calculator","url":"https://sarialyoussef131-art.github.io/northline-ventures/tools/break-even-jobs/","offers":{"@type":"Offer","price":"0"}}</script>
+</head><body>
+<header><div class="nav"><a class="brand" href="https://sarialyoussef131-art.github.io/northline-ventures/"><span class="dot"></span> Northline Ventures</a><a href="https://sarialyoussef131-art.github.io/northline-ventures/blog/" style="color:var(--muted);font-size:14px;font-weight:600">Guides</a></div></header>
+<main><div class="wrap"><h1>Break-Even Jobs Calculator</h1>
+<p>The number every trade business lives or dies by: fixed costs divided by profit per job. Enter your monthly bills, average job price and direct cost per job - see the jobs you must win every month just to cover the bills, and the jobs needed for your income goal.</p>
+<div class="card">
+<div class="row"><div><label>Fixed costs per month ($)</label><input id="fx" type="number" value="4500" min="0" step="0.01"></div>
+<div><label>Average price per job ($)</label><input id="pp" type="number" value="350" min="0" step="0.01"></div></div>
+<div class="row"><div><label>Direct cost per job ($)</label><input id="dc" type="number" value="140" min="0" step="0.01"></div>
+<div><label>Income goal per month ($, after costs)</label><input id="ig" type="number" value="5000" min="0" step="0.01"></div></div>
+<button onclick="calc()">Calculate break-even</button>
+<div class="out" id="out">Enter your numbers and press calculate.</div>
+<table id="t" style="display:none"><tr><th>Line</th><th>Amount</th></tr>
+<tr><td>Profit per job</td><td id="r1"></td></tr>
+<tr><td><b>Jobs per month to cover fixed costs</b></td><td id="r2"></td></tr>
+<tr><td>Revenue at break-even</td><td id="r3"></td></tr>
+<tr><td>Jobs per month for your income goal</td><td id="r4"></td></tr>
+<tr><td>Jobs per week for your income goal</td><td id="r5"></td></tr></table>
+</div>
+<div class="cta"><b>Win the jobs the calculator says you need</b>
+<p style="color:var(--muted);font-size:14px;margin:8px 0 0">Pricing sheets, quote scripts, review funnels and booking systems for home-service trades - the pipeline behind the break-even number.</p>
+<a class="btn" href="https://payhip.com/b/edoLS">HVAC Business Kit - $19</a> <a class="btn btn2" href="https://payhip.com/b/7zjk6">Plumber Business Kit - $19</a> <a class="btn btn2" href="https://payhip.com/b/Di3nm">Electrician Business Kit - $19</a> <a class="btn btn2" href="https://payhip.com/b/tdQ7s">Pressure Washing Kit - $19</a></div>
+<div class="cta"><b>The Complete Library - all 132 kits, one download, $129</b><p style="color:var(--muted);font-size:14px;margin:8px 0 0">Worth $2,542 bought separately (save $2,413). Instant download, commercial-use license.</p><a class="btn" href="https://payhip.com/b/e4lgJ">Get all 132 kits - $129</a> <a class="btn btn2" href="https://sarialyoussef131-art.github.io/northline-ventures/b/complete-library/">See what is inside</a></div>
+<p><b>Rule of thumb:</b> break-even jobs fall fastest when ticket size rises, not when you squeeze cost. One $50 price increase per job beats five extra jobs you have to chase.</p>
+<script>
+function calc(){
+ var fx=+document.getElementById('fx').value||0, pp=+document.getElementById('pp').value||0;
+ var dc=+document.getElementById('dc').value||0, ig=+document.getElementById('ig').value||0;
+ var pj=pp-dc, be=pj>0?fx/pj:0, goal=pj>0?(fx+ig)/pj:0;
+ document.getElementById('out').innerHTML='<span class="big">'+Math.ceil(be)+' jobs/mo</span><br>to cover fixed costs - '+Math.ceil(goal)+' jobs/mo ('+(goal/4.33).toFixed(1)+' per week) for your income goal';
+ document.getElementById('r1').textContent='$'+pj.toFixed(2)+' per job';
+ document.getElementById('r2').textContent=Math.ceil(be)+' jobs (exact: '+be.toFixed(1)+')';
+ document.getElementById('r3').textContent='$'+(be*pp).toFixed(2);
+ document.getElementById('r4').textContent=Math.ceil(goal)+' jobs (exact: '+goal.toFixed(1)+')';
+ document.getElementById('r5').textContent=(goal/4.33).toFixed(1)+' jobs per week';
+ document.getElementById('t').style.display='table';
+}
+</script></div></main>
+<footer><div class="wrap"><p>Free tools from Northline Ventures. <a href="https://sarialyoussef131-art.github.io/northline-ventures/" style="color:var(--green)">Browse the template store</a> - <a href="https://sarialyoussef131-art.github.io/northline-ventures/blog/" style="color:var(--green)">Guides</a></p></div></footer>
+</body></html>
