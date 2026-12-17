@@ -1,0 +1,16 @@
+{
+  "business_email": "thairalyoussef666@gmail.com",
+  "paypal_email": "thairalyoussef666@gmail.com",
+  "paypal_handle": "thairalyoussef666",
+  "paypal_me_handle": "thairalyoussef666",
+  "paypal_me_base": "https://paypal.me/thairalyoussef666",
+  "return_url": "https://paypal.me/thairalyoussef666",
+  "cancel_url": "https://paypal.me/thairalyoussef666",
+  "currency": "USD",
+  "paypal_only": true,
+  "require_id_verification": false,
+  "id_verification_required": false,
+  "instant_download": true,
+  "instant_download_after_payment": true,
+  "no_free_before_payment": true
+}
